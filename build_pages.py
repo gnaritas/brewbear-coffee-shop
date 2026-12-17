@@ -201,10 +201,11 @@ contact_body = """<div class="page-head"><div class="wrap">
     <h2 style="font-size:1.3rem">Find the shop</h2>
     <address class="nap"><b>Brew Bear Coffee Shop</b><br>581 Peace Pipe Road, Unit 5<br>Lac du Flambeau, WI 54538</address>
     <div class="telrow"><a href="tel:+171****6656">(715) 892-6656</a><a href="tel:+171****3346">(715) 588-3346</a></div>
-    <p style="font-size:.92rem">""" + '<a href="' + MAPQ + '">Open in Google Maps →</a></p>' + """
-    <div class="mapwrap" style="margin-top:10px"><iframe title="Map showing Brew Bear Coffee Shop at 581 Peace Pipe Road, Lac du Flambeau, WI 54538" src="""" + MAPQ + """" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen style="height:300px"></iframe></div>
+    <p style="font-size:.92rem"><a href="__MAPQ__">Open in Google Maps →</a></p>
+    <div class="mapwrap" style="margin-top:10px"><iframe title="Map showing Brew Bear Coffee Shop at 581 Peace Pipe Road, Lac du Flambeau, WI 54538" src="__MAPQ__" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen style="height:300px"></iframe></div>
   </div>
 </div></section>"""
+contact_body = contact_body.replace('__MAPQ__', MAPQ)
 page("contact.html", "Visit &amp; Contact — Brew Bear Coffee Shop, Lac du Flambeau WI",
      "Visit Brew Bear Coffee Shop at 581 Peace Pipe Road, Unit 5, Lac du Flambeau, WI 54538, call (715) 892-6656, or send the shop a note.",
      "/contact", contact_body, "/contact", bc(("Home", "/"), ("Contact", "/contact")))
