@@ -60,7 +60,7 @@ def svc(name, desc, path, also=None):
     if also: d["@type"] = ["Service"] + also
     return "<script type=\"application/ld+json\">" + json.dumps(d, ensure_ascii=False) + "</script>"
 
-MAPQ = "https://www.google.com/maps?q=Brew+Bear+Coffee+Shop,+581+Peace+Pipe+Rd,+Lac+du+Flambeau,+WI+54538&output=embed"
+MAPQ = "https://www.google.com/maps?q=581+Peace+Pipe+Rd,+Lac+du+Flambeau,+WI+54538&output=embed"  # NAP-only: "Brew Bear" in q= makes Google open() a stray "" popup frame -> /+ 404 console error (t_ed4b55bd sweep)
 MAP = '<div class="mapwrap"><iframe title="Map showing Brew Bear Coffee Shop at 581 Peace Pipe Road, Lac du Flambeau, WI 54538" src="' + MAPQ + '" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>'
 
 CTA = """<div class="callout"><p><b>Come on in — or call ahead.</b> The counter is open and the coffee is on. Menu prices are posted in the shop; for anything special (a birthday cake, a big order for the crew), give us a ring.</p><div class="ctarow" style="justify-content:flex-start"><a class="btn" href="tel:+17158926656">Call (715) 892-6656</a><a class="btn btn-line" href="/contact">Directions &amp; contact</a></div></div>"""
