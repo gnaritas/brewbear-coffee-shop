@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://brewbear-coffee-shop-demo.up.railway.app/sitemap.xml

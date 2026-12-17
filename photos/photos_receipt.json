@@ -1,0 +1,54 @@
+{
+ "slug": "brewbear-coffee-shop",
+ "biz": "Brew Bear Coffee Shop",
+ "detail_name": "Brew Bear Coffee Shop",
+ "matched_name": "Brew Bear Coffee Shop",
+ "matched_addr": "579 Peace Pipe Rd, Lac Du Flambeau, WI 54538",
+ "fid": "0x4d55f30813dc9d51:0xc02b76787bb4f6b6",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-17T14:48:27-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1Kxik56SBA1KS2mzM8Ep_l3O64rxtRwBvA8e0wbKFm9VrjTOf13eaD8UjBdiUKjwJJVrjoDOSDHpMAOvwWQ5nvgoOmDag95ID7AWQI_VX-YAMWLcmq2SM7k1l-ed9EAZi5Ymr=w900-h675-p-k-no",
+   "bytes": 254045,
+   "w": 900,
+   "h": 675,
+   "sha256": "fdea0b639d6342cb"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg6bSNFF-Y66TgpL0JsnR-BcazFPEsAvakzK6YxtaG2BKJwiXorcehobeM7RFl_bs6x5xApZapf8ok5yGqMEYXTsXyge6hFDu_dQ2iFfFqzUBJjB1dADuUuLNmIb80E7E86Omyx=w900-h675-p-k-no",
+   "bytes": 66261,
+   "w": 900,
+   "h": 675,
+   "sha256": "2ebf9eff0427849c"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi33cEu1Db71lorTIJ77NoJZ383bZkOvHvCkByJiC2HIUoDCjFhXOy_OfB5dQaMoJQuSX9o0vx6U_Z0tlinBpESYREMqeUV7S8J1rYR26sgsu77kC6Xp9CoZvh_phk60Kj5RlLA=w900-h675-p-k-no",
+   "bytes": 75143,
+   "w": 900,
+   "h": 675,
+   "sha256": "7ebc51a20243d16d"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhBGe1FmNq3PPMEleyBlPjZinTkrto3RtMy50LEkxGuUylJNo37STh4Ua47TVmBrhbh6sv-pCsoV6tyWn1qV_huiueYf9RGQ95OVvuZGtspvvuKZnlyP-zzM7F7Vwvo2iB_KrudYQ=w900-h675-p-k-no",
+   "bytes": 64994,
+   "w": 900,
+   "h": 675,
+   "sha256": "1e950816536a2169"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtLUXP1aU4-IHczaBncb-Anm-d2TN_-9zNp6ptpoyZe4JfjiUEmNxkDI_cUY7ZuC9VuwzWCt1Z2sn7AvSgYuDA3_K-SBCf_s7Gcv2GvXmQk8BiNywGSNhaoQeRSWHVsY9npOUrhA=w900-h675-p-k-no",
+   "bytes": 121821,
+   "w": 900,
+   "h": 675,
+   "sha256": "39f026dc2db72059"
+  }
+ ],
+ "photos_available_on_listing": 5
+}
