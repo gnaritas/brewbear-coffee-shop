@@ -15,6 +15,12 @@ the shop's own FB page intro (two independent search-engine reads 2026-12-17).
 - Service domain: `brewbear-coffee-shop-demo.up.railway.app`
   id `a4f67a21-9e04-448e-b0a6-2e28e8f83065` (renamed from auto -production)
 - White-label preview (client-facing link): `https://brewbear-coffee-shop.onsmalltalk.com`
+  - Serving proven byte-identical to local build, BUT as of 2026-12-17 16:05 PT the shared
+    wildcard cert is NOT served (edge falls back to `*.up.railway.app` cert; strict curl 000;
+    domain 32d23553 ISSUE_FAILED / LE rate limit — alert + timeline on cert card t_24779016).
+    Waker cron `subdom-waker-1218` fires the single issuance retry at the LE window
+    ~2026-12-18 23:00 PT; the strict (no `-k`) re-verify is part of that card's acceptance.
+    Do not quote the subdomain link to the owner until a strict-TLS 200 is on the record.
   — wildcard router map entry (map 206→207, commit `6e3207a`..`37b680d`, router redeploy
   `049bfaee` on fleet-3). Router serves it byte-identical (menu sha256 MATCH via subdomain).
 - Railpack pin: `railpack.json` provider=node deploy.startCommand="node server.js"
